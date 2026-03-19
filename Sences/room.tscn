@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bjw707ruoat4v"]
+
+[ext_resource type="Script" uid="uid://da2fiw3uy1cb5" path="res://Sprite/room.gd" id="1_rnoce"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ltyqn"]
+size = Vector2(320, 180)
+
+[node name="Room" type="Area2D" unique_id=1345969291]
+script = ExtResource("1_rnoce")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1502134708]
+shape = SubResource("RectangleShape2D_ltyqn")

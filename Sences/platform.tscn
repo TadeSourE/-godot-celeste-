@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://jl6lb0ftyjb5"]
+
+[ext_resource type="Texture2D" uid="uid://rjtf3x6822t1" path="res://精灵图集 星见雅/wood_slab_left.png" id="1_xlk3k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qrb0g"]
+size = Vector2(16, 6)
+
+[node name="Platform" type="AnimatableBody2D" unique_id=2122739352]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1627521516]
+texture = ExtResource("1_xlk3k")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1674861877]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_qrb0g")
+one_way_collision = true
